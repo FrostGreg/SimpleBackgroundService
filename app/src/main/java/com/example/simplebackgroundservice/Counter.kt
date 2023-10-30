@@ -1,5 +1,6 @@
 package com.example.simplebackgroundservice
 
+import android.os.Binder
 import android.util.Log
 
 class Counter(private val intervalMillis: Long) {
